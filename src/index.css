@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+:root {
+  --font-family-main: "Plus Jakarta Sans", sans-serif;
+  --font-family-text: "Plus Jakarta Sans", sans-serif;
+  --color-set-one-1: #2b5cfd;
+  --color-set-one-2: #254ed7;
+  --color-set-one-3: #0a1425;
+  --color-set-one-4: #fa5b68;
+  --color-set-one-5: #fdb52a;
+  --color-white: #ffffff;
+  --background-white: #ffffff;
+  --color-white-rgba: 255, 255, 255;
+  --color-set-one-bg-1: #f7f8f9;
+  --color-set-one-bg-2: #e6ebff;
+  --color-set-one-bg-3: #eaefff;
+  --color-set-one-bor-1: #e5e7eb;
+  --heading-color-one: #0a1425;
+  --content-color-one: #64728f;
+  --content-color-one-rgba: 100, 114, 143;
+  --menu-color: #0a1425;
+  --box-shadow-1: 0 2px 13px 0px rgba(73, 80, 87, 0.15);
+  --preloader-spinner-color: #2b5cfd;
+  --preloader-spinner-color-1: #6b8dfe;
+  --preloader-spinner-color-2: #aabefe;
+  --preloader-background-color: #d5deff;
+  --preloader-text-color: #fff;
+  --preloader-text-color-1: #0a1425;
+  --background-rgb-1: 0, 0, 0;
+  --background-rgb-2: 227, 227, 227;
+  --color-rgb-1: 100, 114, 143;
+}
+
+@theme {
+ 
+  --font-main: "Plus Jakarta Sans", sans-serif;
+
+  --color-primary: #2b5cfd;
+  --color-primary-dark: #254ed7;
+  --color-accent-red: #fa5b68;
+  --color-accent-yellow: #fdb52a;
+
+  --color-heading: #0a1425;
+  --color-content: #64728f;
+  --color-menu: #0a1425;
+
+  
+  --color-bg-light: #f7f8f9;
+  --color-bg-blue-1: #e6ebff;
+  --color-bg-blue-2: #eaefff;
+  --color-bg-preloader: #d5deff;
+
+  --color-border: #e5e7eb;
+}
+
+
+body {
+  font-family: var(--font-family-main);
+  color: var(--content-color-one);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--heading-color-one);
+}
+
+
+@keyframes shakeY {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.animate-shakeY {
+  animation: shakeY 6s ease-in-out infinite;
+}
+
+
+p {
+    font-size: 16px;
+    line-height: 26px;
+    font-family: var(--font-family-text);
+    font-weight: 400;
+    margin-bottom: 15px;
+    transition: 0.5s ease-in-out;
+    -ms-transition: 0.5s ease-in-out;
+    -moz-transition: 0.5s ease-in-out;
+    -o-transition: 0.5s ease-in-out;
+}
+
+.lead {
+    padding-top: 28px;
+}
+.lead {
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 0px;
+    padding-top: 20px;
+}
